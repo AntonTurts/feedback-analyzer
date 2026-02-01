@@ -1,0 +1,11 @@
+name = "feedback-analyzer"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "feedback-db"
+database_id = "e5c71621-ac56-44e6-8a48-47e0f957c863"

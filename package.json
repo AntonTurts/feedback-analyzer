@@ -1,0 +1,23 @@
+{
+  "name": "feedback-analyzer",
+  "version": "1.0.0",
+  "description": "AI-powered feedback aggregation and analysis tool built on Cloudflare Workers",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "wrangler dev"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "feedback",
+    "analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
